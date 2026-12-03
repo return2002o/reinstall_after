@@ -12,7 +12,7 @@
 1. 下载并执行 `reinstall.sh`（过程中按提示设置临时 `root` 密码，用于重装后首次登录）：
 
 ```bash
-curl -O [https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh](https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh) || wget -O ${_##*/} $_
+curl -O https://raw.githubusercontent.com/bin456789/reinstall/main/reinstall.sh || wget -O ${_##*/} $_
 bash reinstall.sh ubuntu --minimal
 ```
 
@@ -31,13 +31,13 @@ tail -fn+1 /reinstall.log
 ### 推荐方式（保留脚本，方便后期收口临时端口或安全体检）
 
 ```bash
-curl -sSO [https://raw.githubusercontent.com/return2002o/reinstall_after/main/nopassword.sh](https://raw.githubusercontent.com/return2002o/reinstall_after/main/nopassword.sh) && bash nopassword.sh
+curl -sSO https://raw.githubusercontent.com/return2002o/reinstall_after/main/nopassword.sh && bash nopassword.sh
 ```
 
 ### 一次性方式（执行完自动删除脚本）
 
 ```bash
-curl -sSO [https://raw.githubusercontent.com/return2002o/reinstall_after/main/nopassword.sh](https://raw.githubusercontent.com/return2002o/reinstall_after/main/nopassword.sh) && bash nopassword.sh && rm -f nopassword.sh
+curl -sSO https://raw.githubusercontent.com/return2002o/reinstall_after/main/nopassword.sh && bash nopassword.sh && rm -f nopassword.sh
 ```
 
 ---
